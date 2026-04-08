@@ -16,25 +16,6 @@ Implementación desde cero de tres estructuras de datos clásicas en **Go**, sin
 
 ---
 
-## Cómo ejecutar
-
-```bash
-# Clonar el repo
-git clone https://github.com/A00837146/compiladores-tarea1.git
-cd compiladores-tarea1
-
-# Ejecutar todos los test cases
-go run .
-
-# O compilar y ejecutar
-go build -o tarea1
-./tarea1
-```
-
-Requiere **Go 1.21+**. Descarga en https://go.dev/dl/
-
----
-
 ## Estructura del proyecto
 
 ```
